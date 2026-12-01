@@ -47,6 +47,7 @@
       "android": {
         "repo": "killjoy00/EZTrivia",
         "workflow": "android-play-internal.yml",
+        "request": ".github/eztrivia-android-release-request.json",
         "guide": "android/PRODUCTION_RELEASE.md",
         "package": "com.rsm.eztrivia",
         "development": {
