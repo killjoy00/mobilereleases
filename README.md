@@ -4,7 +4,7 @@ All eleven apps, in one place. View current status directly here.
 
 <!-- dashboard:start -->
 
-**Updated:** 2026-12-03 15:56 UTC · [Refresh history](https://github.com/killjoy00/mobilereleases/actions/workflows/mobile-release-status.yml)
+**Updated:** 2026-12-04 05:59 UTC · [Refresh history](https://github.com/killjoy00/mobilereleases/actions/workflows/mobile-release-status.yml)
 
 ### Store releases
 
@@ -13,13 +13,14 @@ All eleven apps, in one place. View current status directly here.
 | [Pack One](https://github.com/killjoy00/mtg-ev-analyzer) | 1.6 | 1.7 (101432) | 1.7 draft | Build 101313 | Build 101360 |
 | [EZ Trivia](https://github.com/killjoy00/EZTrivia) | 1.4.1 | 1.4.1 (40) | None | Build 13 | Build 13 |
 | [Gold Rush](https://github.com/killjoy00/GoldRush) | 1.5 | 1.5 (1028) | None | Build 4 | Build 4 |
-| [Ultimate Tic/Tac/Toe](https://github.com/killjoy00/Ultttt) | Not live | 1.0 (100010) | 1.0 · Waiting | Build 10 | Build 10 |
+| [Ultimate Tic/Tac/Toe](https://github.com/killjoy00/Ultttt) | 1.0 | 1.0 (100010) | 1.0 · Waiting | Build 10 | Build 10 |
 | [Star/Run](https://github.com/killjoy00/StarRun) | Not live | 1.5 (1045) | 1.0 · Waiting | Build 16 | Build 16 (draft); Build 2 |
 | [Ministry](https://github.com/killjoy00/ministry) | Not live | 1.0 (1005) | 1.0 draft | Not live (owner confirmed Nov 26) | Build 4 |
 | [Starport](https://github.com/killjoy00/Starport) | Not live | 0.4.0 (100009) | 1.0 draft | — | — |
 | [Stuffy Land](https://github.com/killjoy00/Starport) | Not live | 0.1.4 (100009) | 1.0 draft | — | — |
 | [Food Finder](https://github.com/killjoy00/foodfinder) | Not set up | Not set up | Not set up | — | — |
 | [TurnPro](https://github.com/killjoy00/TurnPro) | — | — | — | — | — |
+| [Deep Trouble](https://github.com/killjoy00/underpressure) | Check needed | Check needed | Check needed | Check needed | Check needed |
 
 — = not tracked. TestFlight shows version (build). Play shows build numbers and track status, not rollout to every region. A draft is not available to testers. Older checks keep their date or a stale label; check needed means the status is unknown.
 
@@ -33,13 +34,14 @@ All eleven apps, in one place. View current status directly here.
 | [Pack One](https://github.com/killjoy00/mtg-ev-analyzer) | 1.6 (US listing) | 1.7 (101432) in beta testing [2026-12-03 15:16 UTC](https://github.com/killjoy00/mtg-ev-analyzer/actions/runs/47136507879) | 1.7 draft [2026-12-03 15:16 UTC](https://github.com/killjoy00/mtg-ev-analyzer/actions/runs/47136507879) | Code 101313 published on track [2026-12-03 15:16 UTC](https://github.com/killjoy00/mtg-ev-analyzer/actions/runs/47136507879) | Code 101360 published on track [2026-12-03 15:16 UTC](https://github.com/killjoy00/mtg-ev-analyzer/actions/runs/47136507879) |
 | [EZ Trivia](https://github.com/killjoy00/EZTrivia) | 1.4.1 (US listing) | 1.4.1 (40) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | No pending version returned [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Code 13 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) | Code 13 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) |
 | [Gold Rush](https://github.com/killjoy00/GoldRush) | 1.5 (US listing) | 1.5 (1028) in beta testing [2026-12-03 15:21 UTC](https://github.com/killjoy00/GoldRush/actions/runs/47137460774) | No pending version returned [2026-12-03 15:21 UTC](https://github.com/killjoy00/GoldRush/actions/runs/47137460774) | Code 4 published on track [2026-12-03 15:21 UTC](https://github.com/killjoy00/GoldRush/actions/runs/47137460774) | Code 4 published on track [2026-12-03 15:21 UTC](https://github.com/killjoy00/GoldRush/actions/runs/47137460774) |
-| [Ultimate Tic/Tac/Toe](https://github.com/killjoy00/Ultttt) | No ready-for-distribution version returned [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 (100010) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 waiting for review [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Code 10 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) | Code 10 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) |
+| [Ultimate Tic/Tac/Toe](https://github.com/killjoy00/Ultttt) | 1.0 (US listing) | 1.0 (100010) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 waiting for review [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Code 10 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) | Code 10 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) |
 | [Star/Run](https://github.com/killjoy00/StarRun) | No ready-for-distribution version returned [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.5 (1045) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 waiting for review [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Code 16 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) | Code 16 draft, not available; Code 2 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) |
 | [Ministry](https://github.com/killjoy00/ministry) | No ready-for-distribution version returned [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 (1005) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 draft [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Not live (owner confirmed Nov 26) | Code 4 published on track [2026-12-03 15:06 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47134512922) |
 | [Starport](https://github.com/killjoy00/Starport) | No ready-for-distribution version returned [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 0.4.0 (100009) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 draft [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Not tracked | Not tracked |
 | [Stuffy Land](https://github.com/killjoy00/Starport) | No ready-for-distribution version returned [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 0.1.4 (100009) in beta testing [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | 1.0 draft [2026-12-03 14:59 UTC](https://github.com/killjoy00/EZTrivia/actions/runs/47132993137) | Not tracked | Not tracked |
 | [Food Finder](https://github.com/killjoy00/foodfinder) | Store verification not configured | Store verification not configured | Store verification not configured | Not tracked | Not tracked |
 | [TurnPro](https://github.com/killjoy00/TurnPro) | Not tracked | Not tracked | Not tracked | Not tracked | Not tracked |
+| [Deep Trouble](https://github.com/killjoy00/underpressure) | Awaiting store check | Awaiting store check | Awaiting store check | Awaiting store check | Awaiting store check |
 
 US Apple listings and dated provider checks are separate. Play published-on-track status may include staged or halted rollouts; it is not proof of universal public availability. Each dated result links to its evidence; provider observations older than 36 hours are marked stale. **Awaiting store check** means evidence is missing; **Not tracked** means no configured route, not a claim the app does not exist.
 
@@ -50,13 +52,14 @@ US Apple listings and dated provider checks are separate. Play published-on-trac
 | Pack One | [1.7](https://github.com/killjoy00/mtg-ev-analyzer/blob/main/mobile/store-release.json) | [Request file](https://github.com/killjoy00/mtg-ev-analyzer/blob/main/.github/testflight-release-request.json) | [1.0](https://github.com/killjoy00/mtg-ev-analyzer/blob/main/mobile/store-release.json) | [Request file](https://github.com/killjoy00/mtg-ev-analyzer/blob/main/.github/android-internal-release-request.json) |
 | EZ Trivia | [1.4.1](https://github.com/killjoy00/EZTrivia/blob/main/EZTrivia.xcodeproj/project.pbxproj) | [1.4.1](https://github.com/killjoy00/EZTrivia/blob/main/.github/eztrivia-testflight-request.json) | [1.0.0-alpha01](https://github.com/killjoy00/EZTrivia/blob/main/android/app/build.gradle.kts) | [151aa18f, code 13](https://github.com/killjoy00/EZTrivia/blob/main/.github/eztrivia-android-release-request.json) |
 | Gold Rush | [1.03](https://github.com/killjoy00/GoldRush/blob/main/App/GoldRush.xcodeproj/project.pbxproj) | No fixed request | [1.5.1](https://github.com/killjoy00/GoldRush/blob/main/Android/app/build.gradle.kts) | No fixed request |
-| Ultimate Tic/Tac/Toe | [1.0](https://github.com/killjoy00/Ultttt/blob/main/project.yml) | [1.0, 215697c6](https://github.com/killjoy00/EZTrivia/blob/main/.github/ultttt-testflight-request.json) | [1.1.1](https://github.com/killjoy00/Ultttt/blob/main/android/app/build.gradle.kts) | No fixed request |
-| Star/Run | [1.5](https://github.com/killjoy00/StarRun/blob/main/export_presets.cfg) | [1.5, 80b033c4](https://github.com/killjoy00/EZTrivia/blob/main/.github/starrun-release-request.json) | [1.5](https://github.com/killjoy00/StarRun/blob/main/export_presets.cfg) | [1.5, 879700b3, code 16, draft](https://github.com/killjoy00/EZTrivia/blob/main/.github/starrun-android-release-request.json) |
+| Ultimate Tic/Tac/Toe | [1.0.1](https://github.com/killjoy00/Ultttt/blob/main/project.yml) | [1.0.1, b9845e80](https://github.com/killjoy00/EZTrivia/blob/main/.github/ultttt-testflight-request.json) | [1.1.1](https://github.com/killjoy00/Ultttt/blob/main/android/app/build.gradle.kts) | No fixed request |
+| Star/Run | [1.5](https://github.com/killjoy00/StarRun/blob/main/export_presets.cfg) | [1.5, 80b033c4](https://github.com/killjoy00/EZTrivia/blob/main/.github/starrun-release-request.json) | [1.5](https://github.com/killjoy00/StarRun/blob/main/export_presets.cfg) | [1.5.1, c70c9210, code 17, draft](https://github.com/killjoy00/EZTrivia/blob/main/.github/starrun-android-release-request.json) |
 | Ministry | [0.1.0](https://github.com/killjoy00/ministry/blob/main/export_presets.cfg) | [1.0, 5dd23f4b](https://github.com/killjoy00/EZTrivia/blob/main/.github/ministry-testflight-request.json) | [0.1.0](https://github.com/killjoy00/ministry/blob/main/export_presets.cfg) | [0.1.3, 5dd23f4b, code 4](https://github.com/killjoy00/EZTrivia/blob/main/.github/ministry-android-release-request.json) |
 | Starport | [0.4.0](https://github.com/killjoy00/Starport/blob/main/Starport.xcodeproj/project.pbxproj) | [0.4.0, 346416fe](https://github.com/killjoy00/EZTrivia/blob/main/.github/starport-release-request.json) | Not verified | No fixed request |
 | Stuffy Land | [0.1.4](https://github.com/killjoy00/Starport/blob/main/Starport.xcodeproj/project.pbxproj) | [0.1.4, eece4872](https://github.com/killjoy00/EZTrivia/blob/main/.github/stuffyland-release-request.json) | Not verified | No fixed request |
 | Food Finder | [1.0.0](https://github.com/killjoy00/foodfinder/blob/main/mobile/app.json) | No fixed request | Not verified | No fixed request |
 | TurnPro | Not verified | No fixed request | Not verified | No fixed request |
+| Deep Trouble | Not verified | No fixed request | Not verified | No fixed request |
 
 Source versions are configuration values on main (possibly overridden by release workflows). A request is not a build or release.
 
@@ -67,13 +70,14 @@ Source versions are configuration values on main (possibly overridden by release
 | Pack One | [success](https://github.com/killjoy00/mtg-ev-analyzer/actions/runs/46992037361) (2026-12-02) | [success](https://github.com/killjoy00/mtg-ev-analyzer/actions/runs/43925032404) (2026-11-16) |
 | EZ Trivia | [success](https://github.com/killjoy00/EZTrivia/actions/runs/46533939965) (2026-11-30) | [success](https://github.com/killjoy00/EZTrivia/actions/runs/46575214833) (2026-12-01) |
 | Gold Rush | [success](https://github.com/killjoy00/GoldRush/actions/runs/34381862332) (2026-09-09) | [success](https://github.com/killjoy00/GoldRush/actions/runs/35396057156) (2026-09-18) |
-| Ultimate Tic/Tac/Toe | [success](https://github.com/killjoy00/EZTrivia/actions/runs/44330156632) (2026-11-18) | Route not verified |
-| Star/Run | [success](https://github.com/killjoy00/EZTrivia/actions/runs/45907831749) (2026-11-26) | [success](https://github.com/killjoy00/EZTrivia/actions/runs/46992561043) (2026-12-02) |
+| Ultimate Tic/Tac/Toe | [in_progress](https://github.com/killjoy00/EZTrivia/actions/runs/47277237136) (2026-12-04) | Route not verified |
+| Star/Run | [success](https://github.com/killjoy00/EZTrivia/actions/runs/45907831749) (2026-11-26) | [success](https://github.com/killjoy00/EZTrivia/actions/runs/47190607466) (2026-12-03) |
 | Ministry | [success](https://github.com/killjoy00/EZTrivia/actions/runs/44630462522) (2026-11-19) | [success](https://github.com/killjoy00/EZTrivia/actions/runs/44630462523) (2026-11-19) |
 | Starport | [success](https://github.com/killjoy00/EZTrivia/actions/runs/42909547240) (2026-11-10) | Route not verified |
 | Stuffy Land | [success](https://github.com/killjoy00/EZTrivia/actions/runs/42955989321) (2026-11-11) | Route not verified |
 | Food Finder | Route not verified | Route not verified |
 | TurnPro | Route not verified | Route not verified |
+| Deep Trouble | Route not verified | Route not verified |
 
 A successful workflow is not proof of store delivery; signed/uploaded, processing, review submission and tester availability require separate evidence.
 
