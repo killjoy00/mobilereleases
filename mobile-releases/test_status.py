@@ -8,8 +8,11 @@ class StatusTests(unittest.TestCase):
         self.registry = json.loads(status.REGISTRY.read_text())
     def test_inventory(self):
         apps = status.validate_registry(self.registry)
-        self.assertEqual(len(apps), 10)
+        self.assertEqual(len(apps), 11)
         by_id = {a["id"]: a for a in apps}
+        self.assertEqual(by_id["deep-trouble"]["ios"]["bundle"], "com.rsm.underpressure")
+        self.assertEqual(by_id["deep-trouble"]["android"]["package"], "com.rsm.underpressure")
+        self.assertEqual(by_id["deep-trouble"]["status_repo"], "killjoy00/EZTrivia")
         self.assertEqual(by_id["starport"]["source"], by_id["stuffy-land"]["source"])
         self.assertNotEqual(by_id["starport"]["ios"]["bundle"], by_id["stuffy-land"]["ios"]["bundle"])
     def test_run_success_does_not_infer_release(self):

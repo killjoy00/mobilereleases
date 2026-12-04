@@ -231,6 +231,22 @@
       "android": {
         "note": "Future mobile app; no signed route verified."
       }
+    },
+    {
+      "id": "deep-trouble",
+      "name": "Deep Trouble",
+      "source": "killjoy00/underpressure",
+      "ios": {
+        "bundle": "com.rsm.underpressure",
+        "guide": "RELEASE.md",
+        "note": "Capacitor simulator build verified; centralized signed adapter not yet verified."
+      },
+      "android": {
+        "package": "com.rsm.underpressure",
+        "guide": "RELEASE.md",
+        "note": "Capacitor debug APK verified; centralized signed adapter not yet verified."
+      },
+      "status_repo": "killjoy00/EZTrivia"
     }
   ]
 }

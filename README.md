@@ -1,6 +1,6 @@
 # Mobile Releases
 
-All ten apps, in one place. View current status directly here.
+All eleven apps, in one place. View current status directly here.
 
 <!-- dashboard:start -->
 
