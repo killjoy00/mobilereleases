@@ -86,7 +86,7 @@
     },
     {
       "id": "ultimate-ttt",
-      "name": "Ultimate Tic/Tac/Toe",
+      "name": "Ultimate Tic Tac Toe",
       "source": "killjoy00/Ultttt",
       "ios": {
         "bundle": "com.killjoy00.ultttt",
